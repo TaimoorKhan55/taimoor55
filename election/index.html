@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VoteSecure – Online Election Management System</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<!-- APP ROOT -->
+<div id="app"></div>
+ 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="App.js"></script>
+<script>
+	// Fallback: try to run render if App.js loaded but DOMContentLoaded listener missed
+	try {
+		if (window.render) {
+			window.render();
+		} else {
+			const app = document.getElementById('app');
+			if (app && app.innerHTML.trim() === '') {
+				app.innerHTML = '<div style="padding:40px;text-align:center;color:#333;font-family:Arial,Helvetica,sans-serif;">JavaScript did not initialize. Open DevTools (F12) and check the console for errors.</div>';
+			}
+		}
+	} catch (e) {
+		const app = document.getElementById('app');
+		if (app) app.innerHTML = '<div style="padding:40px;text-align:center;color:#c00;font-family:Arial,Helvetica,sans-serif;">Error during initialization. Open DevTools console.</div>';
+	}
+</script>
+</body>
+</html>
+ 
