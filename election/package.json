@@ -1,0 +1,9 @@
+{
+  "name": "election-frontend",
+  "version": "1.0.0",
+  "description": "VoteSecure Frontend",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required'"
+  }
+}
