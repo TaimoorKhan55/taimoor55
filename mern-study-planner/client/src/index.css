@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-slate-800 dark:text-slate-200 transition-colors duration-500 min-h-screen relative overflow-x-hidden;
+    background: radial-gradient(circle at top left, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);
+  }
+  
+  .dark body {
+    background: radial-gradient(circle at top left, #0f172a 0%, #1e1b4b 100%);
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/60 dark:bg-slate-900/60 backdrop-blur-xl border border-white/40 dark:border-slate-700/50 shadow-xl;
+  }
+  .glass-card {
+    @apply bg-white/70 dark:bg-slate-800/70 backdrop-blur-lg border border-white/50 dark:border-slate-700/50 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300;
+  }
+  /* Floating shapes */
+  .shape-blob {
+    @apply absolute rounded-full mix-blend-multiply dark:mix-blend-screen filter blur-3xl opacity-50 dark:opacity-30 animate-blob pointer-events-none;
+  }
+  .animation-delay-2000 { animation-delay: 2s; }
+  .animation-delay-4000 { animation-delay: 4s; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-primary-light hover:from-primary-dark hover:to-primary text-white font-semibold py-3 px-6 rounded-xl shadow-lg shadow-indigo-500/30 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-indigo-500/50;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-white/50 dark:bg-slate-900/50 border border-indigo-100 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-4 focus:ring-indigo-500/20 focus:border-indigo-400 dark:focus:ring-indigo-500/40 dark:text-white transition-all duration-300 backdrop-blur-sm;
+  }
+  
+  .card {
+    @apply glass-card p-6;
+  }
+}
